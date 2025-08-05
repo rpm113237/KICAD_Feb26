@@ -30490,7 +30490,7 @@
 		(layer "Edge.Cuts")
 		(uuid "2147eff6-baf3-4e13-baaa-569f3851c9a3")
 	)
-	(gr_text "PGT 23July25\n(C)2025 Richard P. McClellan"
+	(gr_text "PGT 5Aug25\n(C)2025 Richard P. McClellan"
 		(at 119.5 146.5 0)
 		(layer "B.SilkS")
 		(uuid "000332f4-8b31-472f-be4b-811e0dc823f3")

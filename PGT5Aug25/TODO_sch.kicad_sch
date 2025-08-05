@@ -5,9 +5,9 @@
 	(uuid "57455d18-72eb-41eb-b9cf-6abf75a55c21")
 	(paper "A4")
 	(lib_symbols)
-	(text_box "**********TODO**********\nFor debug--add in a tiny LED on VB_SW.\n\nRPL5010.  Move wakeup to \"WAKE\"?  Connect \"DONE\" and \"WAKE\" to GPIO?  Can DONE be issued \nasynchronously?  Probably.  Diode \"OR\" or another NFET. Can the manual reset be retriggered?  Can we read the switch?\nMay not be worth the effort.\n\nRemoved 5010 from design. Do branch design incorporating the TPL5110.  It is a \"wakeup\" chip, as opposed to a \"dead man\" IC \nwhich is the 5010.  MAY bee able to reduce the 2n7002 collection. Maybe not. They don't cost much.\n\nSquawks:  vbatenable not connected to switch ; NO SHUTDOWN from MPU\n\nConsider the tpl5110--note--this might eliminate the NFET FF?"
+	(text_box "**********TODO**********\nThis is a restart from 23July25 design. The blue charge LED was ON, very dimly, whenever VbatSw is on.  The 23July design assumed it was leakage from the\nbattery charger, had a blocking diode on VUSB feed to battery charger.  No joy.  Who knows where it is coming from.\nVUSB would float up just enough to turn on the blue LED, very dimly.  A 10K to ground fixed it.\n\nSomeday, I will have to get comfortable with git.  (Hello git?)"
 		(exclude_from_sim no)
-		(at 57.785 45.085 0)
+		(at 59.69 53.34 0)
 		(size 197.485 112.395)
 		(margins 2.375 2.375 2.375 2.375)
 		(stroke
@@ -22,7 +22,7 @@
 			(font
 				(face "KiCad Font")
 				(size 2.5 2.5)
-				(color 0 255 0 1)
+				(color 255 0 0 1)
 			)
 			(justify left top)
 		)
