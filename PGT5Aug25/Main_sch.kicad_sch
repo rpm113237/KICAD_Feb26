@@ -16517,7 +16517,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.1k"
+		(property "Value" "0"
 			(at 85.5472 68.453 0)
 			(effects
 				(font
@@ -16571,7 +16571,7 @@
 				(hide yes)
 			)
 		)
-		(property "mpn" "RC0402FR-071K1L"
+		(property "mpn" "RC0402FR-070RL"
 			(at 83.82 67.31 0)
 			(effects
 				(font
@@ -16580,7 +16580,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C138041"
+		(property "LCSC Part #" "C106231"
 			(at 83.82 67.31 0)
 			(effects
 				(font
@@ -16598,7 +16598,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfg P/N" "RC0402FR-071K1L"
+		(property "Mfg P/N" "RC0402FR-070RL"
 			(at 83.82 67.31 0)
 			(effects
 				(font
@@ -17567,7 +17567,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-S3-WROOM-1-N16"
+		(property "Value" "ESP32-S3-WROOM-1-N8"
 			(at 45.212 53.848 90)
 			(effects
 				(font
@@ -17612,7 +17612,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C2913199"
+		(property "LCSC Part #" "C2913198"
 			(at 45.72 44.45 0)
 			(effects
 				(font
@@ -17630,7 +17630,7 @@
 				(hide yes)
 			)
 		)
-		(property "mpn" "ESP32-S3-WROOM-1-N16"
+		(property "mpn" "ESP32-S3-WROOM-1-N8"
 			(at 45.72 44.45 0)
 			(effects
 				(font
@@ -23416,7 +23416,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.1k"
+		(property "Value" "0"
 			(at 94.4372 68.453 0)
 			(effects
 				(font
@@ -23470,7 +23470,7 @@
 				(hide yes)
 			)
 		)
-		(property "mpn" "RC0402FR-071K1L"
+		(property "mpn" "RC0402FR-070RL"
 			(at 92.71 67.31 0)
 			(effects
 				(font
@@ -23479,7 +23479,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C138041"
+		(property "LCSC Part #" "C106231"
 			(at 92.71 67.31 0)
 			(effects
 				(font
@@ -23497,7 +23497,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfg P/N" "RC0402FR-071K1L"
+		(property "Mfg P/N" "RC0402FR-070RL"
 			(at 92.71 67.31 0)
 			(effects
 				(font
