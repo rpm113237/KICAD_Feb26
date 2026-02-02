@@ -1,0 +1,31 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "57455d18-72eb-41eb-b9cf-6abf75a55c21")
+	(paper "A4")
+	(lib_symbols)
+	(text_box "**********TODO**********\nThis is a restart from 23July25 design. The blue charge LED was ON, very dimly, whenever VbatSw is on.  The 23July design assumed it was leakage from the\nbattery charger, had a blocking diode on VUSB feed to battery charger.  No joy.  Who knows where it is coming from.\nVUSB would float up just enough to turn on the blue LED, very dimly.  A 10K to ground fixed it.\n\nSomeday, I will have to get comfortable with git.  (Hello git?)"
+		(exclude_from_sim no)
+		(at 59.69 53.34 0)
+		(size 197.485 112.395)
+		(margins 2.375 2.375 2.375 2.375)
+		(stroke
+			(width 1)
+			(type dash_dot)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 2.5 2.5)
+				(color 255 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "7e4d2743-5f14-4c2d-bdc3-89e358a9e247")
+	)
+)

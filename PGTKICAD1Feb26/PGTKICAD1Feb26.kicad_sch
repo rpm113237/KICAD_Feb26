@@ -1,0 +1,99 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "bb68d35c-02f8-4428-8a9e-4d3fe26512e2")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 100.965 93.98)
+		(size 12.7 10.795)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3020a7a9-a0e4-4496-bdfc-d2fcdcf78540")
+		(property "Sheetname" "Sch_TODO_Sheet"
+			(at 100.965 93.2684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TODO_sch.kicad_sch"
+			(at 100.965 105.3596 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PGTKICAD1Feb26"
+				(path "/bb68d35c-02f8-4428-8a9e-4d3fe26512e2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 131.445 63.5)
+		(size 12.7 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "52a76d84-a3cc-434e-ae01-ac56a793532a")
+		(property "Sheetname" "Main"
+			(at 131.445 62.7884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Main_sch.kicad_sch"
+			(at 131.445 80.5946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PGTKICAD1Feb26"
+				(path "/bb68d35c-02f8-4428-8a9e-4d3fe26512e2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
